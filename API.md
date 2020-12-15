@@ -12,36 +12,54 @@ This page details the API end points and gives examples for how to call them. Al
 
 ### /api/v1/hello
 * Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/hello```
+* Expected Input: none
 * Expected Response: ```"{'message': 'hello'}"```
+* Notes: Good for testing token authentication.
 
 ### /api/v1/item/create
-* Example:
+* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/create```
+* Expected Input:
 * Expected Response:
+* Notes:
 
 ### /api/v1/item/read
-* Example:
+* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/read```
+* Expected Input:
 * Expected Response:
+* Notes:
 
 ### /api/v1/item/update
-* Example:
+* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/update```
+* Expected Input:
 * Expected Response:
+* Notes:
 
 ### /api/v1/item/delete
-* Example:
+* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/delete```
+* Expected Input:
 * Expected Response:
+* Notes:
 
 ### /api/v1/item/claim
-* Example:
+* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/claim```
+* Expected Input:
 * Expected Response:
+* Notes:
 
 ### /api/v1/item/unclaim
-* Example:
+* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/unclaim```
+* Expected Input:
 * Expected Response:
+* Notes:
 
 ### /api/v1/share/create
-* Example:
+* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/share/create```
+* Expected Input:
 * Expected Response:
+* Notes:
 
 ### /api/v1/share/delete
-* Example:
+* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/share/delete```
+* Expected Input:
 * Expected Response:
+* Notes:
