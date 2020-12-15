@@ -6,7 +6,7 @@ Token generation and authentication is handled by [JetStream](https://jetstream.
 
 ## Endpoints
 
-This page details the API end points and gives examples for how to call them
+This page details the API end points and gives examples for how to call them. All end points are authenticated.
 
 ## V1.0
 
