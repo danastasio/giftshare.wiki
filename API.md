@@ -1,5 +1,6 @@
 # API Documentation
 
+The API is a work in progress and far from complete. Use at your own risk. Most of these endpoints don't work yet anyway.
 ## Tokens
 
 Token generation and authentication is handled by [JetStream](https://jetstream.laravel.com/1.x/features/api.html). Once enabled, users can create their own tokens on the "API Tokens" page, which is located in the top right dropdown menu.
