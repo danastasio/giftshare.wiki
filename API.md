@@ -12,11 +12,11 @@ This page details the API end points and gives examples for how to call them. Al
 ## V1.0
 
 ### /api/v1/item/create
+* Method: POST
 * Example: 
 ```bash 
 curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/create
 ```
-* Method: POST
 * Expected Input: 
 ```json
 {"name": "This is the item name", "url": "https://google.com", "description": "A brief (under 255 characters) description" }
