@@ -37,7 +37,10 @@ curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https:
 ### /api/v1/item/info
 * Usage: Gets all information about a specific item from
 * Method: GET
-* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/read```
+* Example: 
+```bash 
+curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/read
+```
 * Expected Input:
 ```json
 {
