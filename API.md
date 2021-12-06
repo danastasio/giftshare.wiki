@@ -11,7 +11,8 @@ This page details the API end points and gives examples for how to call them. Al
 
 ## V1.0
 
-### /api/v1/item/create
+### /api/v1/item/store
+* Usage: Stores an item in the database
 * Method: POST
 * Example: 
 ```bash 
@@ -33,10 +34,31 @@ curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https:
 ```
 * Notes: URL and Description are optional
 
-### /api/v1/item/read
+### /api/v1/item/info
+* Usage: Gets all information about a specific item from
+* Method: GET
 * Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/read```
 * Expected Input:
+```json
+{
+  "id": <ITEM_ID>
+}
+```
 * Expected Response:
+```json
+    {
+      "id": <ITEM_ID>,
+      "name": <ITEM_NAME>,
+      "description": <ITEM_DESCRIPTION>,
+      "url": <ITEM_URL>,
+      "owner_id": <ID_OF_OWNER>,
+      "claimed": true|false,
+      "claimant_id": <ID_OF_CLAIMANT>,
+      "created_at": <DATE_CREATED>,
+      "updated_at": <DATE_UPDATED>,
+      "purchased": true|false,
+    }
+```
 * Notes:
 
 ### /api/v1/item/update
