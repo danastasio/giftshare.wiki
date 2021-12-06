@@ -19,7 +19,10 @@ curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https:
 ```
 * Expected Input: 
 ```json
-{"name": "This is the item name", "url": "https://google.com", "description": "A brief (under 255 characters) description" }
+{
+"name": "This is the item name", 
+"url": "https://google.com", 
+"description": "A brief (under 255 characters) description" }
 ```
 * Expected Response: 
 ```json
