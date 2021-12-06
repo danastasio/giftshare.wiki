@@ -35,11 +35,11 @@ curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https:
 * Notes: URL and Description are optional
 
 ### /api/v1/item/info
-* Usage: Gets all information about a specific item from
+* Usage: Gets all public information about a specific item from
 * Method: GET
 * Example: 
 ```bash 
-curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/read
+curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/info?id=<ITEM_ID>
 ```
 * Expected Input:
 ```json
@@ -57,12 +57,15 @@ curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https:
   "owner_id": "<ID_OF_OWNER>",
   "claimed": true|false,
   "claimant_id": "<ID_OF_CLAIMANT>",
+  "image_url": <IMAGE_URL>,
   "created_at": "<DATE_CREATED>",
   "updated_at": "<DATE_UPDATED>",
+  "deleted_at": "<DATE_DELETED>",
   "purchased": true|false,
+  "priority": "<PRIORITY_LEVEL>",
 }
 ```
-* Notes:
+* Notes:Priority, image_url not currently used.
 
 ### /api/v1/item/update
 * Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/update```
