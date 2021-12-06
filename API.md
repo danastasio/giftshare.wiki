@@ -14,10 +14,12 @@ This page details the API end points and gives examples for how to call them. Al
 ### /api/v1/item/create
 * Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/create```
 * Method: POST
-* Expected Input: ```json
+* Expected Input: 
+```json
 {"name": "This is the item name", "url": "https://google.com", "description": "A brief (under 255 characters) description" }
 ```
-* Expected Response: ```json
+* Expected Response: 
+```json
 {"message": "Item Added"}
 ```
 * Notes: URL and Description are optional
