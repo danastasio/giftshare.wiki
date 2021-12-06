@@ -11,17 +11,12 @@ This page details the API end points and gives examples for how to call them. Al
 
 ## V1.0
 
-### /api/v1/hello
-* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/hello```
-* Expected Input: none
-* Expected Response: ```"{'message': 'hello'}"```
-* Notes: Good for testing token authentication.
-
 ### /api/v1/item/create
 * Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/create```
-* Expected Input:
-* Expected Response:
-* Notes:
+* Method: POST
+* Expected Input: ```json {"name": "This is the item name", "url": "https://google.com", "description": "A brief (under 255 characters) description" }```
+* Expected Response: ```json {"message": "Item Added"}
+* Notes: URL and Description are optional
 
 ### /api/v1/item/read
 * Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/read```
