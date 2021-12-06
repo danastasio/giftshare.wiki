@@ -41,23 +41,23 @@ curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https:
 * Expected Input:
 ```json
 {
-  "id": <ITEM_ID>
+  "id": "<ITEM_ID>"
 }
 ```
 * Expected Response:
 ```json
-    {
-      "id": <ITEM_ID>,
-      "name": <ITEM_NAME>,
-      "description": <ITEM_DESCRIPTION>,
-      "url": <ITEM_URL>,
-      "owner_id": <ID_OF_OWNER>,
-      "claimed": true|false,
-      "claimant_id": <ID_OF_CLAIMANT>,
-      "created_at": <DATE_CREATED>,
-      "updated_at": <DATE_UPDATED>,
-      "purchased": true|false,
-    }
+{
+  "id": "<ITEM_ID>",
+  "name": "<ITEM_NAME>",
+  "description": "<ITEM_DESCRIPTION>",
+  "url": "<ITEM_URL>",
+  "owner_id": "<ID_OF_OWNER>",
+  "claimed": true|false,
+  "claimant_id": "<ID_OF_CLAIMANT>",
+  "created_at": "<DATE_CREATED>",
+  "updated_at": "<DATE_UPDATED>",
+  "purchased": true|false,
+}
 ```
 * Notes:
 
