@@ -16,9 +16,11 @@ This page details the API end points and gives examples for how to call them. Al
 
 ``` GET /api/v1/items ```
 
-**Payload**
+<details><summary><strong>Payload</strong></summary>
 
 None
+
+</details>
 
 <details><summary><strong>Response</strong></summary>
 
@@ -55,7 +57,7 @@ None
 
 ``` POST /api/v1/items ```
 
-**Payload**
+<details><summary><strong>Payload</strong></summary>
 
 ```json
 {
@@ -64,14 +66,16 @@ None
   "description": "It's a graphic novel"
 }
 ```
+</details>
 
-**Response**
+<details><summary><strong>Response</strong></summary>
 
 ```json
 {
   "message": "Item added"
 }
 ```
+</details>
 
 **Notes**
 
