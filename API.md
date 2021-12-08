@@ -263,3 +263,58 @@ email is the email of the person you are attempting to create a share with.
 **Notes**
 
 ID is the ID of the share you are attempting to destroy.
+
+## Claims
+### Claim an Item
+**HTTP Request**
+
+```POST /api/v1/claims```
+
+<details><summary><strong>Payload</strong></summary>
+
+```json
+{
+  "item_id": 12
+}
+```
+</details>
+
+<details><summary><strong>Response</strong></summary>
+
+```json
+{
+  "message": "Item Claimed"
+}
+```
+</details>
+
+**Notes**
+
+None
+
+### Unclaim an Item
+**HTTP Request**
+
+```DELETE /api/v1/claims```
+
+<details><summary><strong>Payload</strong></summary>
+
+```json
+{
+  "item_id": 12
+}
+```
+</details>
+
+<details><summary><strong>Response</strong></summary>
+
+```json
+{
+  "message": "Item Unclaimed"
+}
+```
+</details>
+
+**Notes**
+
+None
