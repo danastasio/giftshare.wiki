@@ -44,7 +44,7 @@ None
   ]
 }
 ```
-</summary>
+</details>
 
 **Notes**
 
