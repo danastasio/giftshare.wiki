@@ -20,7 +20,7 @@ This page details the API end points and gives examples for how to call them. Al
 
 None
 
-<details><summary>**Response**</summary>
+<details><summary><strong>Response</strong></summary>
 
 ```json
 {
