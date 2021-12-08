@@ -12,19 +12,19 @@ This page details the API end points and gives examples for how to call them. Al
 
 ## Items
 ### Get all items belonging to current user
-**HTTP Request**
+&nbsp;&nbsp;&nbsp;&nbsp;**HTTP Request**
 
 ``` GET /api/v1/items ```
 
-<details><summary><strong>Payload</strong></summary>
+&nbsp;&nbsp;&nbsp;&nbsp;<details><summary><strong>Payload</strong></summary>
 
-None
+&nbsp;&nbsp;&nbsp;&nbsp;None
 
 </details>
 
-<details><summary><strong>Response</strong></summary>
+&nbsp;&nbsp;&nbsp;&nbsp;<details><summary><strong>Response</strong></summary>
 
-```json
+&nbsp;&nbsp;&nbsp;&nbsp;```json
 {
   "availability_warning": false,
   "items": [
