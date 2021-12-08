@@ -12,17 +12,17 @@ This page details the API end points and gives examples for how to call them. Al
 
 ## Items
 ### Get all items belonging to current user
-&nbsp;&nbsp;&nbsp;&nbsp;**HTTP Request**
+**HTTP Request**
 
-&nbsp;&nbsp;&nbsp;&nbsp; ``` GET /api/v1/items ```
+``` GET /api/v1/items ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;<details><summary><strong>Payload</strong></summary>
+<details><summary><strong>Payload</strong></summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;None
+None
 
 </details>
 
-&nbsp;&nbsp;&nbsp;&nbsp;<details><summary><strong>Response</strong></summary>
+<details><summary><strong>Response</strong></summary>
 
 ```json
 {
