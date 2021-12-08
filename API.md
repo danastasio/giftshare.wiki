@@ -265,6 +265,63 @@ email is the email of the person you are attempting to create a share with.
 ID is the ID of the share you are attempting to destroy.
 
 ## Claims
+### Get all items claimed by user
+**HTTP Request**
+```GET /api/v1/claims```
+
+<details><summary><strong>Payload</strong></summary>
+
+None
+
+</details>
+
+<details><summary><strong>Response</strong></summary>
+```json
+[
+  {
+    "id": 6,
+    "owner_id": "2",
+    "sharee_id": "1",
+    "created_at": "2021-11-03T14:38:36.000000Z",
+    "updated_at": "2021-11-03T14:38:36.000000Z",
+    "deleted_at": null,
+    "owner": {
+      "id": 2,
+      "name": "Dummy User",
+      "email": "test@user.com",
+      "current_team_id": null,
+      "profile_photo_path": null,
+      "deleted_at": null,
+      "profile_photo_url": "https://ui-avatars.com/api/?name=Dummy+User&color=7F9CF5&background=EBF4FF"
+    },
+    "items": [
+      {
+        "id": 7,
+        "name": "test item",
+        "description": null,
+        "url": "https://google.com",
+        "owner_id": "2",
+        "claimed": true,
+        "claimant_id": "1",
+        "image_url": null,
+        "created_at": "2021-11-12T15:39:32.000000Z",
+        "updated_at": "2021-11-24T16:27:28.000000Z",
+        "deleted_at": null,
+        "purchased": "0",
+        "purchsed": null,
+        "laravel_through_key": "2"
+      }
+    ]
+  }
+]
+```
+
+**Notes**
+
+None
+
+***
+
 ### Claim an Item
 **HTTP Request**
 
