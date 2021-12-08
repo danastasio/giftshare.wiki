@@ -80,3 +80,65 @@ None
 **Notes**
 
 URL and Description are optional
+
+***
+
+### Update an Item
+**HTTP Request**
+
+``` PUT /api/v1/items/{item_id} ```
+
+<details><summary><strong>Payload</strong></summary>
+
+```json
+{
+  "name": "The White Donkey",
+  "url": "https://www.amazon.com/White-Donkey-Terminal-Lance/dp/0316362832/ref=sr_1_1?keywords=the+white+donkey&qid=1638976129&sr=8-1",
+  "description": "It's a graphic novel"
+}
+```
+</details>
+
+<details><summary><strong>Response</strong></summary>
+
+```json
+{
+  "message": "Item updated"
+}
+```
+</details>
+
+**Notes**
+
+URL and Description are optional
+
+***
+
+### Delete an Item
+**HTTP Request**
+
+``` DELETE /api/v1/items```
+
+<details><summary><strong>Payload</strong></summary>
+
+```json
+{
+  "id": 12
+}
+```
+</details>
+
+<details><summary><strong>Response</strong></summary>
+
+```json
+{
+  "message": "Item Deleted"
+}
+```
+</details>
+
+**Notes**
+
+None
+
+***
