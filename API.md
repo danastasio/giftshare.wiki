@@ -1,24 +1,22 @@
-# API Documentation
+The API is a work in progress and far from complete. Use at your own risk.
 
-The API is a work in progress and far from complete. Use at your own risk. Most of these endpoints don't work yet anyway.
-## Tokens
+# Tokens
 
 Token generation and authentication is handled by [JetStream](https://jetstream.laravel.com/1.x/features/api.html). Once enabled, users can create their own tokens on the "API Tokens" page, which is located in the top right dropdown menu.
 
-## Endpoints
+# Endpoints
 
 This page details the API end points and gives examples for how to call them. All end points are authenticated.
 
-## V1.0
-### Items
-#### Get all items belonging to current user
-##### HTTP Request
+## Items
+### Get all items belonging to current user
+### HTTP Request
 ``` GET /api/v1/items ```
 
-#### Payload
+### Payload
 None
 
-#### Response
+### Response
 ```json
 {
   "availability_warning": false,
@@ -41,3 +39,5 @@ None
   ]
 }
 ```
+### Notes
+None
