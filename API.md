@@ -13,12 +13,15 @@ This page details the API end points and gives examples for how to call them. Al
 ## Items
 ### Get all items belonging to current user
 **HTTP Request**
+
 ``` GET /api/v1/items ```
 
 **Payload**
+
 None
 
 **Response**
+
 ```json
 {
   "availability_warning": false,
@@ -41,5 +44,7 @@ None
   ]
 }
 ```
+
 **Notes**
+
 None
