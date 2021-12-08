@@ -207,3 +207,59 @@ None
 URL and Description are optional
 
 ***
+
+### Create a Share
+**HTTP Request**
+
+``` PUT /api/v1/shares```
+
+<details><summary><strong>Payload</strong></summary>
+
+```json
+{
+  "email": "user@gmail.com
+}
+```
+</details>
+
+<details><summary><strong>Response</strong></summary>
+
+```json
+{
+  "message": "Share Created"
+}
+```
+</details>
+
+**Notes**
+
+email is the email of the person you are attempting to create a share with.
+
+***
+
+### Delete a Share
+**HTTP Request**
+
+```DELETE /api/v1/shares```
+
+<details><summary><strong>Payload</strong></summary>
+
+```json
+{
+  "id": 12
+}
+```
+</details>
+
+<details><summary><strong>Response</strong></summary>
+
+```json
+{
+  "message": "List revoked from user"
+}
+```
+</details>
+
+**Notes**
+
+ID is the ID of the share you are attempting to destroy.
