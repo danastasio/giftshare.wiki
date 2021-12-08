@@ -20,7 +20,7 @@ This page details the API end points and gives examples for how to call them. Al
 
 None
 
-**Response**
+<details><summary>**Response**</summary>
 
 ```json
 {
@@ -44,7 +44,35 @@ None
   ]
 }
 ```
+</summary>
 
 **Notes**
 
 None
+
+### Create new Item
+**HTTP Request**
+
+``` POST /api/v1/items ```
+
+**Payload**
+
+```json
+{
+  "name": "The White Donkey",
+  "url": "https://www.amazon.com/White-Donkey-Terminal-Lance/dp/0316362832/ref=sr_1_1?keywords=the+white+donkey&qid=1638976129&sr=8-1",
+  "description": "It's a graphic novel"
+}
+```
+
+**Response**
+
+```json
+{
+  "message": "Item added"
+}
+```
+
+**Notes**
+
+URL and Description are optional
