@@ -10,95 +10,33 @@ Token generation and authentication is handled by [JetStream](https://jetstream.
 This page details the API end points and gives examples for how to call them. All end points are authenticated.
 
 ## V1.0
+### Items
+#### Get all items belonging to current user
+##### HTTP Request
+``` GET /api/v1/items ```
 
-### /api/v1/item/store
-* Usage: Stores an item in the database
-* Method: POST
-* Example: 
-```bash 
-curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/create
-```
-* Expected Input: 
+#### Payload
+None
+
+#### Response
 ```json
 {
-  "name": "This is the item name", 
-  "url": "https://google.com", 
-  "description": "A brief (under 255 characters) description"
+  "availability_warning": false,
+  "items": [
+    {
+      "id": 1,
+      "name": "The Big Lebowski",
+      "description": "Yeah, well, that's just like, uh, your opinion, man",
+      "url": "https://www.amazon.com/Big-Lebowski-Blu-ray-Jeff-Bridges/dp/B07G2CJLNN/ref=sr_1_1?dchild=1&keywords=the+big+lebowski&qid=1635945322&qsid=130-3526940-1665363&sr=8-1&sres=B07G2CJLNN%2CB01MRHZM0G%2CB0089ATC2K%2C1531901816%2CB0000B1OGV%2CB002IAIC0U%2CB0002W19S8%2CB077HP8V44%2CB0053CANNY%2CB00D6M8HR2%2CB076WZQ1KQ%2CB000M06GS8%2CB07G1XX3MM%2C1531904343%2C1985135329%2CB01578RC5A&srpt=DOWNLOADABLE_MOVIE",
+      "owner_id": "1",
+      "claimed": true,
+      "claimant_id": "2",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51f04ukq6JL._SX300_SY300_QL70_ML2_.jpg",
+      "created_at": "2021-10-31T14:48:25.000000Z",
+      "updated_at": "2021-11-03T14:06:03.000000Z",
+      "deleted_at": null,
+      "purchased": null,
+      "purchsed": null
+    }
 }
 ```
-* Expected Response: 
-```json
-{
-  "message": "Item Added"
-}
-```
-* Notes: URL and Description are optional
-
-### /api/v1/item/info
-* Usage: Gets all public information about a specific item from
-* Method: GET
-* Example: 
-```bash 
-curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/info?id=<ITEM_ID>
-```
-* Expected Input:
-```json
-{
-  "id": "<ITEM_ID>"
-}
-```
-* Expected Response:
-```json
-{
-  "id": "<ITEM_ID>",
-  "name": "<ITEM_NAME>",
-  "description": "<ITEM_DESCRIPTION>",
-  "url": "<ITEM_URL>",
-  "owner_id": "<ID_OF_OWNER>",
-  "claimed": true|false,
-  "claimant_id": "<ID_OF_CLAIMANT>",
-  "image_url": <IMAGE_URL>,
-  "created_at": "<DATE_CREATED>",
-  "updated_at": "<DATE_UPDATED>",
-  "deleted_at": "<DATE_DELETED>",
-  "purchased": true|false,
-  "priority": "<PRIORITY_LEVEL>",
-}
-```
-* Notes:Priority, image_url not currently used.
-
-### /api/v1/item/update
-* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/update```
-* Expected Input:
-* Expected Response:
-* Notes:
-
-### /api/v1/item/delete
-* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/delete```
-* Expected Input:
-* Expected Response:
-* Notes:
-
-### /api/v1/item/claim
-* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/claim```
-* Expected Input:
-* Expected Response:
-* Notes:
-
-### /api/v1/item/unclaim
-* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/item/unclaim```
-* Expected Input:
-* Expected Response:
-* Notes:
-
-### /api/v1/share/create
-* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/share/create```
-* Expected Input:
-* Expected Response:
-* Notes:
-
-### /api/v1/share/delete
-* Example: ```curl -H "Accept: application/json" -H "Authorization: Bearer XXX" -X POST https://{server}/api/v1/share/delete```
-* Expected Input:
-* Expected Response:
-* Notes:
