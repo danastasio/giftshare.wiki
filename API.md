@@ -14,7 +14,7 @@ This page details the API end points and gives examples for how to call them. Al
 ### Get all items belonging to current user
 &nbsp;&nbsp;&nbsp;&nbsp;**HTTP Request**
 
-``` GET /api/v1/items ```
+&nbsp;&nbsp;&nbsp;&nbsp; ``` GET /api/v1/items ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;<details><summary><strong>Payload</strong></summary>
 
@@ -24,7 +24,7 @@ This page details the API end points and gives examples for how to call them. Al
 
 &nbsp;&nbsp;&nbsp;&nbsp;<details><summary><strong>Response</strong></summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;```json
+```json
 {
   "availability_warning": false,
   "items": [
