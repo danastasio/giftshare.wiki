@@ -38,5 +38,6 @@ None
       "purchased": null,
       "purchsed": null
     }
+  ]
 }
 ```
