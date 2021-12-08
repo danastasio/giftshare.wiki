@@ -142,3 +142,68 @@ URL and Description are optional
 None
 
 ***
+
+## Shares
+### Get all share information for currently logged in user
+
+**HTTP Request**
+
+``` GET /api/v1/shares```
+
+<details><summary><strong>Payload</strong></summary>
+
+None
+
+</details>
+
+<details><summary><strong>Response</strong></summary>
+
+```json
+{
+  "shared_with_others": [
+    {
+      "id": 5,
+      "owner_id": "1",
+      "sharee_id": "2",
+      "created_at": "2021-10-31T14:55:05.000000Z",
+      "updated_at": "2021-11-17T16:21:35.000000Z",
+      "deleted_at": "2021-11-17T16:21:35.000000Z",
+      "sharee": {
+        "id": 2,
+        "name": "Dummy User",
+        "email": "test@asdf.com",
+        "current_team_id": null,
+        "profile_photo_path": null,
+        "deleted_at": null,
+        "profile_photo_url": "https://ui-avatars.com/api/?name=Dummy+User&color=7F9CF5&background=EBF4FF"
+      }
+    }
+  ],
+  "shared_with_me": [
+    {
+      "id": 6,
+      "owner_id": "2",
+      "sharee_id": "1",
+      "created_at": "2021-11-03T14:38:36.000000Z",
+      "updated_at": "2021-11-03T14:38:36.000000Z",
+      "deleted_at": null,
+      "owner": {
+        "id": 2,
+        "name": "Dummy User",
+        "email": "test@user.com",
+        "current_team_id": null,
+        "profile_photo_path": null,
+        "deleted_at": null,
+        "profile_photo_url": "https://ui-avatars.com/api/?name=Dummy+User&color=7F9CF5&background=EBF4FF"
+      }
+    }
+  ]
+}
+```
+</details>
+
+**Notes**
+
+URL and Description are optional
+
+***
