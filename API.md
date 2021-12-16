@@ -1,4 +1,4 @@
-The API is a work in progress and far from complete. Use at your own risk.
+The API is a work in progress. It's fairly thorough and should be ready for production, but it isn't well tested. Please let me know if you encounter any issues.
 
 # Tokens
 
