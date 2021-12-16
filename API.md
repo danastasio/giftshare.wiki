@@ -144,7 +144,7 @@ None
 ***
 
 ## Shares
-### Get all share information for currently logged in user
+### Get all share information for current user
 
 **HTTP Request**
 
@@ -217,7 +217,7 @@ URL and Description are optional
 
 ```json
 {
-  "email": "user@gmail.com
+  "email": "user@email.com"
 }
 ```
 </details>
